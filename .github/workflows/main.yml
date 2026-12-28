@@ -15,7 +15,7 @@ jobs:
       - name: Setup reprepro debian repository
         uses: myci-actions/add-deb-repo@11
         with:
-          repo: deb https://packaging.gitlab.io/reprepro-multiple-versions noble main
+          repo: deb https://packaging.gitlab.io/reprepro-multiple-versions/resolute resolute main
           repo-name: reprepro-multiple-versions
           keys-asc: https://packaging.gitlab.io/reprepro-multiple-versions/gpg.key
           update: true
