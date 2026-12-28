@@ -1,5 +1,5 @@
 Package: bat
-Version: 0.26.1
+Version: 0.27.0
 Maintainer: David Peter <mail@david-peter.de>
 Homepage: https://github.com/sharkdp/bat
 Architecture: arm64
@@ -7,12 +7,12 @@ Provides: bat
 Conflicts: bat-musl
 Priority: optional
 Section: utils
-Filename: pool/main/b/bat/bat_0.26.1_arm64.deb
-Size: 2862796
-SHA512: d16ef949c512284e8e596d391874e1af2f3bb541aadde884eb33f6faf8ef8c7a14bf85c9a33f926a78ebd1eb7e024cc47cb1976540265be5b43ce70561222667
-SHA256: 4a70c3f6236f2c621bd68357257e21b78c9497de4de1e803301ec0209f168653
-SHA1: 7729dc4d8dab58934b08aede000cd39945169d53
-MD5sum: f45743c81770dabff2abd8c263e5759f
+Filename: pool/main/b/bat/bat_0.27.0_arm64.deb
+Size: 3200880
+SHA512: af1182a611a6d63e8538614cde68ad23dfbd3a8e7d106137b759fa985d4df9e9b43d981e971040c48f7ac004a60779b54123f8d72f60fcdafc5f4ef1f5482b5a
+SHA256: 84d4bd0939bea5c9d7d7ffc85074ea44fdadb81ac15963c82a341cbebeb8ae9a
+SHA1: f3d3f1676f9d236354b7f7bd47deb88bba5c68b4
+MD5sum: 5e4b89319dd0223447f07f86480bdfc3
 Description: cat(1) clone with wings.
   A cat(1) clone with syntax highlighting and Git integration.
 
@@ -35,21 +35,21 @@ Description: cat(1) clone with wings.
   A cat(1) clone with syntax highlighting and Git integration.
 
 Package: cloudflared
-Version: 2026.10.6
+Version: 2026.12.2
 License: Apache License Version 2.0
 Vendor: Cloudflare
 Architecture: arm64
 Maintainer: Cloudflare <support@cloudflare.com>
-Installed-Size: 36786
+Installed-Size: 37236
 Homepage: https://github.com/cloudflare/cloudflared
 Priority: optional
 Section: utils
-Filename: pool/main/c/cloudflared/cloudflared_2026.10.6_arm64.deb
-Size: 18294398
-SHA512: c9fc30c98b67426be2cf7c4ab8d6578fab1e4ee6fff1fae72ec5c6667f6ba531bfbbf4ce8af3fb98c1aa464f851069cb078bd19065d99f8cf517a2e7720aae42
-SHA256: 621cd69e4c01c04813d74f446ccdd7eead7808dd9f6bfe0d15f7126d15a75792
-SHA1: e4938611718c9a55a77fafd751ea2b22857ea4c3
-MD5sum: 7f898c8d73c4dfa45f46508a33941902
+Filename: pool/main/c/cloudflared/cloudflared_2026.12.2_arm64.deb
+Size: 18499388
+SHA512: c4342543252249f1081c248c6e59697581bddd7b2b18c178437a306f62580ff37bf5da1a2e74c663fe1354d1bb82b86b33e8c97d2d9556800bb32264bd40e602
+SHA256: 4965447dd47f3a30d3a98cc6b2f17e3bdacf2576d7a987a934b38986397caa33
+SHA1: 285b9faea77b4db7c60f896a5711a8d085dea51e
+MD5sum: 3451ef4db8d208edda0f4b78da500651
 Description: Cloudflare Tunnel daemon
 
 Package: fastfetch
@@ -57,33 +57,33 @@ Architecture: arm64
 Depends: libc6 (>= 2.35)
 Priority: optional
 Section: utils
-Filename: pool/main/f/fastfetch/fastfetch_2.70.0_arm64.deb
-Size: 1520810
-SHA512: cc812c9f2a994cdf0689dddde4a14368e149deec51931626d18f0a3a3084bd3ea9f261b36c1a29a932f947c52b12ea46dd36f745725d4f94fccff85634363592
-SHA256: 25053651486d97b8731dd6bc59e725944e39adcdcd903741334c1c3282a7281d
-SHA1: 836f90289f991a6fd547d339b93445beaa2f831d
-MD5sum: f47832a6c530bfeb4dc34233c234d922
+Filename: pool/main/f/fastfetch/fastfetch_2.73.1_arm64.deb
+Size: 1569672
+SHA512: 9483a87117b07e73618f3e960d9c48a033a1a25b83277bffe879dc9ed8296d5ff8863d174ac25f5e4affe3937787c2a14e79d9d79cc5b287a72fa025ed10d31a
+SHA256: 9067204d178549d4109dc264b629f496c46af84ceb913648048d5c7d5cdfce78
+SHA1: e2de064a311328d3032e0fa21fd902d69032fc96
+MD5sum: 63a80308f5e4b840e6c2eb4d7ac14e7a
 Description: Fast neofetch-like system information tool
  fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
 Homepage: https://github.com/fastfetch-cli/fastfetch
 Maintainer: Carter Li <zhangsongcui@live.cn>
-Version: 2.70.0
-Installed-Size: 4308
+Version: 2.73.1
+Installed-Size: 4426
 
 Package: fzf
-Version: 0.74.5
+Version: 0.77.0
 Maintainer: Junegunn Choi <junegunn.c@gmail.com>
 Architecture: arm64
 Homepage: https://github.com/junegunn/fzf
-Installed-Size: 2030
+Installed-Size: 2150
 Priority: optional
 Section: utils
-Filename: pool/main/f/fzf/fzf_0.74.5_arm64.deb
-Size: 1721316
-SHA512: 142d2f2e76c21aae5ae7d7d2c07cfb9069b52dd80765e9a9ede68c733becd29a09d7514d7fc1f7e03f8785b453ad7c4bc44d9a7c9fb8df6db10ab200b207d0c2
-SHA256: 54d58a9b0c967857a490fd922022901b15baf9d1f57f7933c200f7224363eac9
-SHA1: 0f43bb369a6d1d5366b452a107403557f8f202de
-MD5sum: 149ca39881c00c26f14a1c7b8c369708
+Filename: pool/main/f/fzf/fzf_0.77.0_arm64.deb
+Size: 1804756
+SHA512: 16eb5c916ca1e34e10a09cca579accdac3ba81f1c008a71cbeb9913dfc1a6739f913a09b72e1b8df6f6a6d69f8f112596bf61b755a3d8d77d77ead14ac964e91
+SHA256: 536583ff731b1d6da886bcf3bd78daf9b49d15ac035025f9f932705de70069f2
+SHA1: 7276a2be27c481a2bf93d1f2f6055fd16b1a7344
+MD5sum: f856661d7ccc65cb4184a514b3fd59de
 Description: fzf is a general-purpose command-line fuzzy finder.
 
 Package: gcm
@@ -105,42 +105,42 @@ Description: Cross Platform Git Credential Manager command line utility.
  For more information see https://aka.ms/gcm
 
 Package: rpi-imager
-Version: 2.0.12-1
+Version: 2.1.0-1
 Architecture: arm64
 Maintainer: Tom Dewey <tom.dewey@raspberrypi.com>
-Installed-Size: 34589
+Installed-Size: 32409
 Depends: fuse, util-linux (>= 2.37), pkexec, libstdc++6, libatomic1, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libxcb-glx0, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libwayland-cursor0, libegl1, libgl1, libopengl0, libdbus-1-3, libdrm2, libgbm1, libinput10, libudev1
 Recommends: udisks2
 Conflicts: rpi-imager-embedded
 Homepage: https://www.raspberrypi.com/software
 Priority: optional
 Section: utils
-Filename: pool/main/r/rpi-imager/rpi-imager_2.0.12-1_arm64.deb
-Size: 34342624
-SHA512: 6ba4e0c0aab1ef149d6a90520abd20a1ae702194cc4e66390f6cdcd30c12258a6acf19bc3d1b862a8ba7d9a6b5c5c830932a28c8867e31490fa4ff14dfcd44fd
-SHA256: 4e240267f1a73757d195e620a7bca797bd4375f6e314a25861f131008b775477
-SHA1: 539115e59d74ed379c6f07779747e2cf7200b437
-MD5sum: 9023066f46ba6d18db5541bbe231eb78
+Filename: pool/main/r/rpi-imager/rpi-imager_2.1.0-1_arm64.deb
+Size: 31370488
+SHA512: 77540d6c218d946f1ce0652c6d0f34402be8df0b3406eaa84c2bb92a6d03a8776501f6ca4fd3faccd9841b31b82ef4081ed72fe1097421f728797a42038971a1
+SHA256: 077c549509f681d54ea86853de26b3b1bfd8ec1c409ce7efa12b5c5358049021
+SHA1: 1f30f6068a319c7b17daad2efde26c1337c5b614
+MD5sum: 32361443c3e65ac356a4b1c524c30733
 Description: Raspberry Pi Imaging utility
  A user-friendly tool for creating bootable media for Raspberry Pi Devices.
 
 Package: rpi-imager-cli
 Source: rpi-imager
-Version: 2.0.12-1
+Version: 2.1.0-1
 Architecture: arm64
 Maintainer: Tom Dewey <tom.dewey@raspberrypi.com>
-Installed-Size: 10123
+Installed-Size: 11651
 Depends: fuse, util-linux (>= 2.37), libstdc++6, libatomic1
 Conflicts: rpi-imager, rpi-imager-embedded
 Homepage: https://www.raspberrypi.com/software
 Priority: optional
 Section: utils
-Filename: pool/main/r/rpi-imager/rpi-imager-cli_2.0.12-1_arm64.deb
-Size: 9624296
-SHA512: bc49d1e324d6c65f06c296028b66ea450ea24f8ed4787152309a609d4000768747b873aa4d5daf2b4d41134c5a7c29598b2da193e46ee735b0be6a2f927ea87c
-SHA256: 99256dbf280cccf7721e5c1bbfbc464414b147b8ba3868a8fea5f9361ece19a6
-SHA1: 0324ca6991108d73e3622e9fe232300ebc64926e
-MD5sum: 5e3d13cfebb3acb58b65fc933e7e6003
+Filename: pool/main/r/rpi-imager/rpi-imager-cli_2.1.0-1_arm64.deb
+Size: 11048876
+SHA512: 45417aec1e4f1af3efd05fd1c915780d531788adbc7c3f5ad62cf57c71587f2b21032e28e96e806c05063fbde5b843c72201db9983d6240b69dc7a783dc85aad
+SHA256: a1b925799ba8fba011325edaab80da360a00faca5d2f904d4277ead3d8a63d4a
+SHA1: 175c0eb189fe57aa4c95f5ccf76520047c6fbddb
+MD5sum: fda1cd100df029360db6b8f9cd5e65c7
 Description: Raspberry Pi Imaging utility (command-line only)
  A command-line tool for creating bootable media for Raspberry Pi devices.
  .
@@ -154,22 +154,22 @@ Description: Raspberry Pi Imaging utility (command-line only)
 
 Package: rpi-imager-embedded
 Source: rpi-imager
-Version: 2.0.12-1
+Version: 2.1.0-1
 Architecture: arm64
 Maintainer: Tom Dewey <tom.dewey@raspberrypi.com>
-Installed-Size: 72003
+Installed-Size: 73045
 Depends: util-linux (>= 2.37), libc6, libgcc-s1, libstdc++6, libdrm2, libinput10, libudev1
 Suggests: rpi-eeprom, firmware-brcm80211
 Conflicts: rpi-imager
 Homepage: https://www.raspberrypi.com/software
 Priority: optional
 Section: utils
-Filename: pool/main/r/rpi-imager/rpi-imager-embedded_2.0.12-1_arm64.deb
-Size: 16623664
-SHA512: 3889178ce2db566be8419567c2217e2f0833bac9b51f34ddaa47cdfd73e8e1c4f2d2e2666c77528e7233ffa86650320a5a1ae83f3d9ddf1f866500a6fe87ca7a
-SHA256: 5b4476af1542712ae0b8da51a076613166872aedcca3fca7f1482ca137b8fd2f
-SHA1: ea16289ba86570b454e258cf36239b2cbf3bd37c
-MD5sum: d3cefdf63f7074035b8e0438f0fa6b7a
+Filename: pool/main/r/rpi-imager/rpi-imager-embedded_2.1.0-1_arm64.deb
+Size: 17390252
+SHA512: e4a644256a002167710fd579844fda419b5f571d58d1286456935f349860fd4acf19ebf085474c86920a2414b04c62d1cf31fb3dd4569683aa788083116ad361
+SHA256: 640df10af3f697597816b372f502859bf0f8bf29bfa40e10ba8710f19c548c7c
+SHA1: c8d8d99f43edc8b2dce587f0678ad10815d5087e
+MD5sum: 34a19a9ec59a7a15b6739d5398e11e2c
 Description: Raspberry Pi Imaging utility for embedded systems
  A user-friendly tool for creating bootable media for Raspberry Pi devices,
  optimized for embedded systems.
@@ -181,53 +181,55 @@ Description: Raspberry Pi Imaging utility for embedded systems
   - Supports DRM/KMS rendering
 
 Package: rustdesk
-Version: 1.5.0
+Version: 1.5.5
 Architecture: arm64
 Maintainer: rustdesk <info@rustdesk.com>
 Homepage: https://rustdesk.com
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire
-Recommends: libayatana-appindicator3-1
+Recommends: libayatana-appindicator3-1, libdrm2 (>= 2.4.101), libegl1, libgles2
+Conflicts: rustdesk-unattended-wayland
+Replaces: rustdesk-unattended-wayland
 Priority: optional
 Section: utils
-Filename: pool/main/r/rustdesk/rustdesk_1.5.0_arm64.deb
-Size: 23194980
-SHA512: f674adb6ed6af239cf574baaf9d0e5a859d4ddfc2b6aa0946950a9baf6a0c6fb127cde9563fd6e92a90b1ce8b31392825320d13e239955012dfa96ca2a321ed7
-SHA256: 1f2fc9be8321c10347aa33cb13198c6a956aec272c5e58ac81f4c0ef04037df3
-SHA1: 89e495517002e5a2a93c8afdbd702cddf4fecf21
-MD5sum: a3c4e4cb9716ddb802dd6a26f665e7cc
+Filename: pool/main/r/rustdesk/rustdesk_1.5.5_arm64.deb
+Size: 23932356
+SHA512: 61b319c6796ecdd0311a64086c9c7b587f2ac26a55eaacaaf8b0149c45220e4c8c4649bc90cd7e04d08645c2dac0b4e1bca2d293368436625df1edc33ca60c73
+SHA256: 3d9e5f106b7844a306f6b7041075c47510693b62b3aff3b37d69edb99e5d2520
+SHA1: 3bda2b1e4d622da0c38407e3c0f948089e9535cb
+MD5sum: cf70e94b33de37a02b7ea921cff5ed4b
 Description: A remote control software.
 
 Package: yt-dlp
-Version: 2026.10.26
+Version: 2026.12.12
 Maintainer: yt-dlp maintainers <maintainers@yt-dlp.org>
 Architecture: arm64
 Homepage: https://github.com/yt-dlp/yt-dlp
-Installed-Size: 39834
+Installed-Size: 39897
 Priority: optional
 Section: utils
-Filename: pool/main/y/yt-dlp/yt-dlp_2026.10.26_arm64.deb
-Size: 40242256
-SHA512: b7072e8ae21ae3c52e5d719dc05f127cdd9ec7a363ac2cc006d34cb894b20d62f364a4ebb640e20eae4864d8c603f7da8f15da5edcf4cc03505b63a9abda5e4a
-SHA256: 1227fbb78925cd52a3121d8c128320726205c938ad84824dc493f3878022b758
-SHA1: 25cde3f3c36e4b59c36a3cc2b6ecc2566f60fec7
-MD5sum: f9905a7e320325ec39c37fbfedd1e410
+Filename: pool/main/y/yt-dlp/yt-dlp_2026.12.12_arm64.deb
+Size: 40309480
+SHA512: 165f5d00a6bd34b4728390864b9d3088b4d15cb3cb2c5fa276d4e2465d214204fac85f8104968725063729394873373d29a57af4f0bf3a0ebbcfe9178b4ef084
+SHA256: 8c7848a04e3ad3e128eb8537e34ff4fa7716a6d50dc0a9991da129e9428eb395
+SHA1: 040e17506c40528bd563dca86730f31b976419a7
+MD5sum: 7649f6afa644ff7f653bfd77730a0817
 Description: yt-dlp is a feature-rich command-line audio/video downloader with support for thousands of sites.
 
 Package: zoxide
-Version: 0.10.0-1
+Version: 0.11.0-1
 Architecture: arm64
 Homepage: https://github.com/ajeetdsouza/zoxide
 Maintainer: Ajeet D'Souza <98ajeet@gmail.com>
-Installed-Size: 1119
+Installed-Size: 1194
 Depends: 
 Priority: optional
 Section: utils
-Filename: pool/main/z/zoxide/zoxide_0.10.0-1_arm64.deb
-Size: 420708
-SHA512: 1d564efd3e7e6161c142db37477d1625d177a3125bade54d7cae9a7f4a052a36ebed8043bb36aae7c877a5d303093f10502e6e750bcbe259edb0f3b6e5ec5dd6
-SHA256: f4799bcf1a4f43c0197b75fd4876fcef79d502280e236e327cb154a6fedf1e40
-SHA1: 2d8eefeb061ce1e718d36b5fab0467834cea663d
-MD5sum: ea52925083128ed19d7e6f2c91699ab8
+Filename: pool/main/z/zoxide/zoxide_0.11.0-1_arm64.deb
+Size: 431920
+SHA512: c7f87fcf5363b2783ca87ad03f72cea4364f028ccd23d4bf5e3278136d5895bc0ea229368fc9dd91b554e2a0a3c58fb9ee379fdf2aad9569d8d4cbe1362587cd
+SHA256: 72375293f2b76780b32402938c2001b31da19d24098cda3e56e880e3ddfeb53d
+SHA1: 0d4a3806db7df6bc42a4df93438dba8cc373b95c
+MD5sum: 38ef7f06cde962bd17141c9c792ef3f1
 Description: A smarter cd command for your terminal
  zoxide is a smarter cd command, inspired by z and autojump. It remembers which
  directories you use most frequently, so you can "jump" to them in just a few

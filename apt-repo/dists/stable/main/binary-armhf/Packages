@@ -1,5 +1,5 @@
 Package: bat
-Version: 0.26.1
+Version: 0.27.0
 Maintainer: David Peter <mail@david-peter.de>
 Homepage: https://github.com/sharkdp/bat
 Architecture: armhf
@@ -7,31 +7,31 @@ Provides: bat
 Conflicts: bat-musl
 Priority: optional
 Section: utils
-Filename: pool/main/b/bat/bat_0.26.1_armhf.deb
-Size: 2908064
-SHA512: de2da2934717d397775bca59794955be84cba511556246ba515f4258ea3dca62bb47e37d30eab55cf23bc74f72b8d83631011af2a4c0b1bc032c5763d78ebc34
-SHA256: 6e3a00d061be73f66282d6dce0533bcaebcb331eb555b38c2802e7ee220dc512
-SHA1: 7217fd9ed7bc9810b8e3fc71daf46726b184bf5a
-MD5sum: d199abe07cb112aaeda01913411bb61c
+Filename: pool/main/b/bat/bat_0.27.0_armhf.deb
+Size: 3235448
+SHA512: c926fc6dbb570ca692934b40ad31ac4b0858ad28c12de79d07d5cccc22a1e295ad3a220d66f110c368e446bf337b4b4b98d1e602305a786d2a8c3a5ff45105eb
+SHA256: 9bc1ade9b4fd2bbeb0ccaa05c32f75f2004e61fdc15a233cb4e0cd00cf5c8298
+SHA1: 67f57403bb0bf419f14299689c89d62e668bc7e3
+MD5sum: bc81574a6437da28441efa9bc1e5e941
 Description: cat(1) clone with wings.
   A cat(1) clone with syntax highlighting and Git integration.
 
 Package: cloudflared
-Version: 2026.10.6
+Version: 2026.12.2
 License: Apache License Version 2.0
 Vendor: Cloudflare
 Architecture: armhf
 Maintainer: Cloudflare <support@cloudflare.com>
-Installed-Size: 36210
+Installed-Size: 36588
 Homepage: https://github.com/cloudflare/cloudflared
 Priority: optional
 Section: utils
-Filename: pool/main/c/cloudflared/cloudflared_2026.10.6_armhf.deb
-Size: 18312784
-SHA512: befb2e129e3eb9a68adfee237db62155433ee820d27f8ed19eed53a7e005afe7cf1c3b9391a7a6fcada7e16cddfb5d45a408279456bfd343c48afc712d3c5638
-SHA256: 11d02b0e4664b2e2be4171969ddd1d5a2143ad42c5dccdf0353fca46d0be81c1
-SHA1: 73ffea175c6e2f7bdb0287e2bba847c5d7fb8762
-MD5sum: dd2d42f4b3e08ea9e0eebcea7bd6c24b
+Filename: pool/main/c/cloudflared/cloudflared_2026.12.2_armhf.deb
+Size: 18514452
+SHA512: c8beefc00058d442b1001a6321d0db288384f6d3570526854ee8a1f14ed897489c73c1c5e4ea75d2c94d0daf9a0d02e49856dccc34d0620ec9c276ffb3887fea
+SHA256: aa3ac3eb36ac4499a5e8a9d75e2d7dab3ed743e1026766e3fca46bd56a54736a
+SHA1: 96eaaa8535708045394b31afa51b17d9fd2d98a8
+MD5sum: 2585a81641d1b903d05a8012ef565347
 Description: Cloudflare Tunnel daemon
 
 Package: fastfetch
@@ -39,72 +39,72 @@ Architecture: armhf
 Depends: libc6 (>= 2.35)
 Priority: optional
 Section: utils
-Filename: pool/main/f/fastfetch/fastfetch_2.70.0_armhf.deb
-Size: 6564166
-SHA512: 2046ecfa6bb8fd71cbf6a3228413952fe33968c63654eda3e4858eb22ba131794158c64c9ec7c0b62ada19a838e67fab9bd0a5161040936b79370fed7d857dc6
-SHA256: 7a60f37661d5b15dcce55c601f833dbcf13b1cc23edaab0f2e5cf4d00d5674f8
-SHA1: 5ddc6045946c8e37b2e028cea1db5a5c621e2da4
-MD5sum: a3e5473074cef0dff6a928c3655a8358
+Filename: pool/main/f/fastfetch/fastfetch_2.73.1_armhf.deb
+Size: 6817016
+SHA512: 75166b7ed396e1a4fe6e0a2276e2084a7732c4f8f52e6f49a668eec75f0a3bd729b63a0a857d42c3b9d79e8dcddd9b73a55cc4c8edd84f115c37f0a31c96f930
+SHA256: 5fbd0a4fa6b7816c0f649144e6dc0dc88e3ae995271a13ec4ad0c6169290b964
+SHA1: 94786cafaccc52bd56a2494f1227a134bbdba9ad
+MD5sum: 5b393d3f15d1be47e7838a83d17bb784
 Description: Fast neofetch-like system information tool
  fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
 Homepage: https://github.com/fastfetch-cli/fastfetch
 Maintainer: Carter Li <zhangsongcui@live.cn>
-Version: 2.70.0
-Installed-Size: 16289
+Version: 2.73.1
+Installed-Size: 16834
 
 Package: fzf
-Version: 0.74.5
+Version: 0.77.0
 Maintainer: Junegunn Choi <junegunn.c@gmail.com>
 Architecture: armhf
 Homepage: https://github.com/junegunn/fzf
-Installed-Size: 2100
+Installed-Size: 2214
 Priority: optional
 Section: utils
-Filename: pool/main/f/fzf/fzf_0.74.5_armhf.deb
-Size: 1753012
-SHA512: ba20441675678b01e869b4320b3176efbff3c2ceec211c0ccf5e046bedf0a61dc18bab9f818c2fd5db3bf900a9153c95c8685ee2a7bf3f3952669a728e481759
-SHA256: ead2b52c0f88bc6d3bad086f34b4588871d169ea2cf834bb5c7ce8f021e3c54d
-SHA1: db8375da11f41b47aa54ee5609cff509e88e8cae
-MD5sum: 8acedde50a4aa2fbfa004a9db99944bc
+Filename: pool/main/f/fzf/fzf_0.77.0_armhf.deb
+Size: 1835726
+SHA512: e41a3970ea6514dad4f8d2e81df8cf137247fc0e8d66d70d507484b7167c55a8cb08b7860c2e142ed51bcdcaa9e0d456fecc49c7f4dde1057e5e175cc5cba427
+SHA256: c4dfe822f51382b7975b4aa43bee610d078fcb8ca5c3e13496c18362b4c92396
+SHA1: 50e489348f6371dafe8c6b532cae9017be1a66d1
+MD5sum: 6bdffcdfbfe9d5bbb8762d7a03df0898
 Description: fzf is a general-purpose command-line fuzzy finder.
 
 Package: rpi-imager
-Version: 2.0.12-1
+Version: 2.1.0-1
 Architecture: armhf
 Maintainer: Tom Dewey <tom.dewey@raspberrypi.com>
-Installed-Size: 32634
+Installed-Size: 30594
 Depends: fuse, util-linux (>= 2.37), pkexec, libstdc++6, libatomic1, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libxcb-glx0, libxkbcommon0, libxkbcommon-x11-0, libwayland-client0, libwayland-cursor0, libegl1, libgl1, libopengl0, libdbus-1-3, libdrm2, libgbm1, libinput10, libudev1
 Recommends: udisks2
 Conflicts: rpi-imager-embedded
 Homepage: https://www.raspberrypi.com/software
 Priority: optional
 Section: utils
-Filename: pool/main/r/rpi-imager/rpi-imager_2.0.12-1_armhf.deb
-Size: 32553064
-SHA512: 3cad41f5843f09a4ba07976466cf849a08fc4b372f9700f778c9dc5b8bd550f0decc4091d3bf1b86724715a10824a83513724ee0c4983fd473978b0de23f9130
-SHA256: 071f7d6d4735c648025c66579b89f1b40d8f2dc090bcc5671a683caea7d6a934
-SHA1: aa5dff73d6485c2e93782faf361ab4b5d80314a3
-MD5sum: f5910c8a95398732de3390c5e5f97955
+Filename: pool/main/r/rpi-imager/rpi-imager_2.1.0-1_armhf.deb
+Size: 29717156
+SHA512: 9b30674b28cfafaaccecafb624d61ceee9244652c601faa3d00cd0db1ebe99d5b942fe356e57fe304f5b1c9b170181e5e3f237e56ae160b72e7ddea2dbaf7ec6
+SHA256: 939f7d6776451b2ee2da76db2c4e2c67724ca5cc0192f3307772870292697d97
+SHA1: 97a7ec6f5b51d0dffb00118595144d7a1c175032
+MD5sum: 78b4777e9af3624360a3d3b60d594b4a
 Description: Raspberry Pi Imaging utility
  A user-friendly tool for creating bootable media for Raspberry Pi Devices.
 
 Package: rpi-imager-cli
 Source: rpi-imager
-Version: 2.0.12-1
+Version: 2.1.0-1
 Architecture: armhf
 Maintainer: Tom Dewey <tom.dewey@raspberrypi.com>
-Installed-Size: 9616
+Installed-Size: 11004
 Depends: fuse, util-linux (>= 2.37), libstdc++6, libatomic1
 Conflicts: rpi-imager, rpi-imager-embedded
 Homepage: https://www.raspberrypi.com/software
 Priority: optional
 Section: utils
-Filename: pool/main/r/rpi-imager/rpi-imager-cli_2.0.12-1_armhf.deb
-Size: 9234892
-SHA512: 51741d19fe6435afd0916fb1f5b9a62fc14207ab4a383f11a0e02dd556413fe2a0eedd195410c59818cab505e1cacc8dc4022f74447cb5a867a236a4a10baed0
-SHA256: 8abbe022d2a2806b1c0de2c3a27141c54d3a988b94a831027cf926c7eb5f7725
-SHA1: 1fa654df438497581a09ffd1865688077a64fb60
-MD5sum: ca42adc934e994ac9088224e08128d8e
+Filename: pool/main/r/rpi-imager/rpi-imager-cli_2.1.0-1_armhf.deb
+Size: 10519996
+SHA512: a780506e19f5412fb07de305e7317118027ba84eea3a7d1100cc6ddbd6ab63f48b59ca4b5dc18fb2cbaad428c19975763b0ee9a0d51b94865649ffa032a4750d
+SHA256: d3d38731a14f37ecc0c153c8495204db26f4ce00b8d5016510010d1b1f0a7b36
+SHA1: 5231d2043e80e7fdb62ebf9a3cb3c6aa0af59086
+MD5sum: 1195278a7cdc501cd8210fa400700e5c
 Description: Raspberry Pi Imaging utility (command-line only)
  A command-line tool for creating bootable media for Raspberry Pi devices.
  .
@@ -117,20 +117,20 @@ Description: Raspberry Pi Imaging utility (command-line only)
   - Ideal for scripting and CI/CD pipelines
 
 Package: zoxide
-Version: 0.10.0-1
+Version: 0.11.0-1
 Architecture: armhf
 Homepage: https://github.com/ajeetdsouza/zoxide
 Maintainer: Ajeet D'Souza <98ajeet@gmail.com>
-Installed-Size: 1093
+Installed-Size: 1136
 Depends: 
 Priority: optional
 Section: utils
-Filename: pool/main/z/zoxide/zoxide_0.10.0-1_armhf.deb
-Size: 423784
-SHA512: 7c60117e272bda136a8013c9c9801c4198176f0655c7f7b58551cb67e5acecd4ce80742f8237a254d3c7f8843c6f4a00288401262e2ec48fc444599d81af47d3
-SHA256: ef7895cf10ba89f71953d058c386e5b313fa0f439dc351b331640129d7a81ae8
-SHA1: 0990b8b4911436cb0b376a213ec0cd7ae4d28fc0
-MD5sum: 06ed248277d24ae8fa6104c3fb36f9f2
+Filename: pool/main/z/zoxide/zoxide_0.11.0-1_armhf.deb
+Size: 436300
+SHA512: 4cafc503a404e5ec130220e391a5dd1dd8856cd1aefdd34e242ea4e413f05a4e15c7553ca0bead9bb80b51fd78f22df7e7347980e9ae8e271e37c77bc82375a2
+SHA256: 2612c207af3a8d3d1b16bb889912542173a52b2978ad79a7fe4cb3a0a35043c8
+SHA1: efd23bcfc4d5400be216f4a93669e1f100945959
+MD5sum: 95849fa0e620e3eff520375aa9759b3e
 Description: A smarter cd command for your terminal
  zoxide is a smarter cd command, inspired by z and autojump. It remembers which
  directories you use most frequently, so you can "jump" to them in just a few
