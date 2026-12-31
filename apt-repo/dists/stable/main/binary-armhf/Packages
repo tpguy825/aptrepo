@@ -39,18 +39,18 @@ Architecture: armhf
 Depends: libc6 (>= 2.35)
 Priority: optional
 Section: utils
-Filename: pool/main/f/fastfetch/fastfetch_2.73.1_armhf.deb
-Size: 6817016
-SHA512: 75166b7ed396e1a4fe6e0a2276e2084a7732c4f8f52e6f49a668eec75f0a3bd729b63a0a857d42c3b9d79e8dcddd9b73a55cc4c8edd84f115c37f0a31c96f930
-SHA256: 5fbd0a4fa6b7816c0f649144e6dc0dc88e3ae995271a13ec4ad0c6169290b964
-SHA1: 94786cafaccc52bd56a2494f1227a134bbdba9ad
-MD5sum: 5b393d3f15d1be47e7838a83d17bb784
+Filename: pool/main/f/fastfetch/fastfetch_2.74.0_armhf.deb
+Size: 6982560
+SHA512: c2d528f8cdd7fa69a02d6310a1d59a1e3a2b37f320059cc7ed6d6943121177b6a120f6567f91050215811082d9fe79ea390f3257a4ad7ee813e8aab17698b931
+SHA256: a4c73baff590eafb67b7e72b041ecd52adfdf9380b159294bc9fbc2145efed43
+SHA1: f4ad33ef7bf480f7834baf17084b8dd2412a4b7f
+MD5sum: f6737bd18c3e419dcb82b7da2aebd4c2
 Description: Fast neofetch-like system information tool
  fastfetch is a neofetch-like tool for fetching system information and displaying them in a pretty way. It is written mostly in C to achieve much better performance.
 Homepage: https://github.com/fastfetch-cli/fastfetch
 Maintainer: Carter Li <zhangsongcui@live.cn>
-Version: 2.73.1
-Installed-Size: 16834
+Version: 2.74.0
+Installed-Size: 17203
 
 Package: fzf
 Version: 0.77.0
